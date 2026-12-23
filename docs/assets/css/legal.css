@@ -1,0 +1,39 @@
+:root { --main: #04384c; --text: #333; --link: #0f62b0; --line: #dcdcdc; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #fdfdfd; color: var(--text); font: 16px/1.85 "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, Roboto, sans-serif; overflow-wrap: anywhere; }
+html[lang="en"] body { font-family: -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif; line-height: 1.7; overflow-wrap: break-word; }
+a { color: var(--link); text-underline-offset: .2em; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+.inner { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.site-header { border-bottom: 1px solid var(--line); background: #fff; }
+.site-header .inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 24px; padding-block: 14px; }
+.logo { display: block; line-height: 0; }
+.logo img { height: 36px; width: auto; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 24px; }
+nav a { padding: 6px 0; font-size: .875rem; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+.site-header nav a { color: var(--text); }
+main { max-width: 808px; margin: 0 auto; padding: 48px 24px 88px; }
+h1, h2, h3 { line-height: 1.5; text-wrap: balance; }
+h1 { margin: 0 0 32px; padding-bottom: 16px; border-bottom: 2px solid var(--main); font-size: 1.75rem; }
+h2 { margin: 56px 0 16px; padding-left: 14px; border-left: 4px solid var(--main); font-size: 1.25rem; }
+h3 { margin: 32px 0 12px; font-size: 1.0625rem; }
+p, ul, ol { margin: 0 0 1.25em; }
+ul, ol { padding-left: 1.5em; }
+li { margin-bottom: .35em; }
+table { width: 100%; margin-bottom: 1.5em; border-collapse: collapse; }
+th, td { padding: 10px 14px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { background: var(--main); color: #fff; }
+.site-footer { background: #0a0a0a; color: #fff; }
+.site-footer .inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding-block: 28px; }
+.site-footer a { color: #fff; }
+.site-footer small { font-size: .8125rem; }
+@media (max-width: 599px) {
+  .inner { padding-inline: 18px; }
+  main { padding: 32px 18px 64px; }
+  h1 { font-size: 1.4375rem; }
+  h2 { margin-top: 44px; font-size: 1.125rem; }
+  .logo img { height: 30px; }
+}
+@media print { .site-header nav, .site-footer nav { display: none; } .site-footer { background: none; color: inherit; } }
