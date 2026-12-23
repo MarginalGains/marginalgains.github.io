@@ -1,11 +1,12 @@
 title: マージナルゲイン株式会社 / Marginal Gains, Inc.
 lang: ja
+locale: ja_JP
 # 見た目は _layouts/default.html と assets/css/legal.css。会社サイト(marginalgains.jp)の配色に合わせている
 defaults:
   - scope: { path: "" }
     values: { layout: default }
   # 英語版は共有時の言語情報(og:locale)も英語にする
   - scope: { path: "*.en.md" }
-    values: { lang: en }
+    values: { lang: en, locale: en_US }
   - scope: { path: "*/*.en.md" }
-    values: { lang: en }
+    values: { lang: en, locale: en_US }

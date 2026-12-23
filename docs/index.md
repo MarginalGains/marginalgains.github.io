@@ -5,10 +5,11 @@ description: マージナルゲイン株式会社が提供するアプリ・サ�
 
 マージナルゲイン株式会社が提供するアプリ・サービスの利用規約とプライバシーポリシーです。
 
-## 全サービス共通
+## プライバシーポリシー
+
+Suihei を除くモバイルアプリと、当社のウェブサイトに適用されます。
 
 - [プライバシーポリシー](./privacy-policy.html)([English](./privacy-policy.en.html))
-- [特定商取引法に基づく表記](https://marginalgains.jp/tokushoho/)
 
 ## 利用規約
 
@@ -25,3 +26,7 @@ Suihei の規約とプライバシーポリシーは、製品サイトに掲載�
 
 - [利用規約](https://suihei.marginalgains.jp/ja/terms/)([English](https://suihei.marginalgains.jp/terms/))
 - [プライバシーポリシー](https://suihei.marginalgains.jp/ja/privacy/)([English](https://suihei.marginalgains.jp/privacy/))
+
+## 特定商取引法
+
+- [特定商取引法に基づく表記](https://marginalgains.jp/tokushoho/)
