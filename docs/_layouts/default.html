@@ -1,0 +1,35 @@
+{%- comment -%} 英語版は「<名前>.en.md」。ファイル名で言語を判定する {%- endcomment -%}
+{%- assign en = false -%}{%- if page.path contains '.en.' -%}{%- assign en = true -%}{%- endif -%}
+<!DOCTYPE html>
+<html lang="{% if en %}en{% else %}ja{% endif %}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<link rel="stylesheet" href="{{ '/assets/css/legal.css' | relative_url }}?v={{ site.github.build_revision | slice: 0, 8 }}">
+</head>
+<body>
+<header class="site-header">
+  <div class="inner">
+    <a class="logo" href="https://marginalgains.jp/"><img src="{{ '/assets/img/logo.png' | relative_url }}" alt="{% if en %}Marginal Gains, Inc.{% else %}マージナルゲイン株式会社{% endif %}" height="36"></a>
+    <nav>
+      <a href="{{ '/' | relative_url }}">{% if en %}All policies{% else %}規約・ポリシー一覧{% endif %}</a>
+      <a href="https://marginalgains.jp/contact/">{% if en %}Contact{% else %}お問い合わせ{% endif %}</a>
+    </nav>
+  </div>
+</header>
+<main>
+{{ content }}
+</main>
+<footer class="site-footer">
+  <div class="inner">
+    <nav>
+      <a href="https://marginalgains.jp/">{% if en %}Company site (Japanese){% else %}会社サイト{% endif %}</a>
+      <a href="{{ '/' | relative_url }}">{% if en %}All policies{% else %}規約・ポリシー一覧{% endif %}</a>
+      <a href="https://marginalgains.jp/tokushoho/">{% if en %}Legal notice (Japanese){% else %}特定商取引法に基づく表記{% endif %}</a>
+    </nav>
+    <small>© {% if en %}Marginal Gains, Inc.{% else %}マージナルゲイン株式会社{% endif %}</small>
+  </div>
+</footer>
+</body>
+</html>

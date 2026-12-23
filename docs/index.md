@@ -1,0 +1,27 @@
+---
+description: マージナルゲイン株式会社が提供するアプリ・サービスの利用規約とプライバシーポリシーの一覧です。
+---
+# 規約・ポリシー
+
+マージナルゲイン株式会社が提供するアプリ・サービスの利用規約とプライバシーポリシーです。
+
+## 全サービス共通
+
+- [プライバシーポリシー](./privacy-policy.html)([English](./privacy-policy.en.html))
+- [特定商取引法に基づく表記](https://marginalgains.jp/tokushoho/)
+
+## 利用規約
+
+- [10分名刺](./10min-meishi/term-of-services.html)
+- [10分フォトカレンダー](./10min-photo-calendar/term-of-services.html)
+- [10分のし](./10min-noshi/term-of-services.html)
+- [なまえる](./naming/term-of-services.html)
+- [Wi-Fi接続サポート](./wifi-connector/term-of-services.html)([English](./wifi-connector/term-of-services.en.html))
+- [セクレア](./secrea/term-of-services.html)([English](./secrea/term-of-services.en.html))
+
+## Suihei
+
+Suihei の規約とプライバシーポリシーは、製品サイトに掲載しています。
+
+- [利用規約](https://suihei.marginalgains.jp/ja/terms/)([English](https://suihei.marginalgains.jp/terms/))
+- [プライバシーポリシー](https://suihei.marginalgains.jp/ja/privacy/)([English](https://suihei.marginalgains.jp/privacy/))

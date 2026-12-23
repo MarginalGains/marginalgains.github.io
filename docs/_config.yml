@@ -1,11 +1,11 @@
-# https://github.com/pages-themes/modernist
-remote_theme: pages-themes/modernist@v0.2.0
-plugins:
-- jekyll-remote-theme # add this line to the plugins list if you already have one
 title: マージナルゲイン株式会社 / Marginal Gains, Inc.
-description: 
-# description: The corpolation Legal sites.
-show_downloads: [false]
-# show_downloads: ["true" or "false" (unquoted) to indicate whether to provide a download URL]
-# google_analytics: [Your Google Analytics tracking ID]
-
+lang: ja
+# 見た目は _layouts/default.html と assets/css/legal.css。会社サイト(marginalgains.jp)の配色に合わせている
+defaults:
+  - scope: { path: "" }
+    values: { layout: default }
+  # 英語版は共有時の言語情報(og:locale)も英語にする
+  - scope: { path: "*.en.md" }
+    values: { lang: en }
+  - scope: { path: "*/*.en.md" }
+    values: { lang: en }
