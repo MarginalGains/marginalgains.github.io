@@ -40,7 +40,7 @@
 
 ### Meta Audience Network による広告
 
-一部の本アプリ（「Wi-Fi Connect」の Android 版・iOS 版、「なまえる」の Android 版）では、Google AdMob のメディエーション機能を通じて、Meta Platforms, Inc. およびその関連会社（以下「Meta」）が提供する広告ネットワーク「Meta Audience Network」の広告を表示することがあります。広告配信に関連して、Meta Audience Network SDK が以下のような情報を自動的に収集し Meta に送信することがあります。
+一部の本アプリ（「Wi-Fi接続サポート」（Wi-Fi Connect）の Android 版・iOS 版、「なまえる」の Android 版）では、Google AdMob のメディエーション機能を通じて、Meta Platforms, Inc. およびその関連会社（以下「Meta」）が提供する広告ネットワーク「Meta Audience Network」の広告を表示することがあります。広告配信に関連して、Meta Audience Network SDK が以下のような情報を自動的に収集し Meta に送信することがあります。
 
 - 端末の識別子（Android 広告 ID、Apple IDFA など）
 - 端末情報（端末モデル、画面サイズ、OS、メディエーションプラットフォームおよび SDK のバージョンなど）
@@ -129,4 +129,4 @@
 
 本ポリシーに関するお問い合わせは、お問合せページまたは該当アプリのストアページに記載の連絡先までお願いいたします。
 
-最終更新日: 2026年6月5日
+最終更新日: 2026年12月24日

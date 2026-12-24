@@ -40,7 +40,7 @@ This information is used by Google for purposes such as ad delivery, ad measurem
 
 ### Advertising by Meta Audience Network
 
-Some of our Apps (the Android and iOS versions of "Wi-Fi Connect" and the Android version of "なまえる" (Namaeru)) may display advertisements from Meta Audience Network, an advertising network provided by Meta Platforms, Inc. and its affiliates ("Meta"), through the mediation feature of Google AdMob. In connection with serving advertisements, the Meta Audience Network SDK may automatically collect and transmit to Meta certain information, such as:
+Some of our Apps (the Android and iOS versions of "Wi-Fi Connection Helper" (Wi-Fi Connect) and the Android version of "なまえる" (Namaeru)) may display advertisements from Meta Audience Network, an advertising network provided by Meta Platforms, Inc. and its affiliates ("Meta"), through the mediation feature of Google AdMob. In connection with serving advertisements, the Meta Audience Network SDK may automatically collect and transmit to Meta certain information, such as:
 
 - Device identifiers (e.g., Android Advertising ID, Apple IDFA)
 - Device information (e.g., device model, screen size, OS, and mediation platform and SDK versions)
@@ -129,4 +129,4 @@ Marginal Gains, Inc.
 
 For inquiries regarding this Privacy Policy, please contact us through the contact details listed on the store page of the relevant App.
 
-Last updated: June 5, 2026
+Last updated: December 24, 2026
