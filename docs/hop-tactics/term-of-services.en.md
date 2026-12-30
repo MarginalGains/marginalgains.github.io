@@ -25,14 +25,14 @@ For information such as the seller, see the [notice based on the Act on Specifie
 ## Article 3 (Gems and Items)
 
 - There are paid Gems, which you buy and receive, and free Gems, which you receive in the game.
-- Gems, and items exchanged for Gems, can be used only in the App. They cannot be exchanged for cash or other things, and cannot be given to other people.
+- Gems, and items exchanged for Gems, can be used only in the App. They cannot be converted into cash or other property, and cannot be given to other people.
 - Records of Gems and items are stored on your device. **When you delete the App, reset your device, or change devices, the remaining Gems and items are lost and cannot be restored.** They are not included in cloud save either. They also cannot be moved between iOS and Android.
 - Paid Gems have no expiration date.
-- Gems that have been used cannot be given back.
+- Gems that have been used cannot be restored.
 
 ## Article 4 (Returns and Refunds)
 
-- Because of the nature of digital products, we do not accept returns or give refunds after purchase, except where recognized by laws and regulations. Refunds through a store are subject to each store’s rules.
+- Because of the nature of digital products, we do not accept returns or give refunds after purchase, except where permitted by laws and regulations. Refunds through a store are subject to each store’s rules.
 - If a purchase of paid Gems is refunded or cancelled after you have received them, that amount of Gems is deducted from your remaining Gems. If the remainder is not enough, the shortfall is deducted from the paid Gems you receive next. Nothing is deducted from free Gems, items already exchanged, play records, or stories you have bought.
 - If a purchase of a story or chapter is refunded or cancelled, that story or chapter may no longer be playable, except for the part that can be tried for free.
 

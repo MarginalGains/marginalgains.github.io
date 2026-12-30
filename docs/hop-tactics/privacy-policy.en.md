@@ -10,7 +10,7 @@ The App does not ask you to register an account. It does not collect your name, 
 
 | Information | Where it is stored or sent | Purpose |
 | --- | --- | --- |
-| Play records (which islands you have cleared, a battle you have suspended, and settings) | Your device. If you use cloud save, they are also stored in your own iCloud or Google Drive. We do not receive these records | To keep your progress in the game |
+| Play records (your progress in clearing islands, a battle you have suspended, and settings) | Your device. If you use cloud save, they are also stored in your own iCloud or Google Drive. We do not receive these records | To keep your progress in the game |
 | Gems, items, and records of purchases | Your device | To keep what you have bought and what you have received |
 | Information used to confirm purchases (Android version: the type of product, the purchase identifier issued by Google Play, a random ID that the App creates on the device, the date and time of confirmation, and the date and time of cancellation) | Our purchase verification server (run on the services of Cloudflare, Inc.). The purchase identifier is stored in a form that cannot be reversed (a hash) | To confirm that a purchase is valid, to prevent the same purchase from being received twice, and to reflect cancellations and refunds |
 | Connection records (the date and time of the connection and the source IP address) made when a purchase is confirmed and when the App asks whether a purchase has been refunded (a device that has received paid Gems does this at times such as when the App starts) | The same server. They are deleted after 7 days | To investigate fraudulent use and to respond to failures |
@@ -31,7 +31,7 @@ You can change your ad consent at any time from “Ad privacy settings” (広�
 
 This section applies only to versions of the App that have this setting under “Settings” (設定).
 
-Only while you have turned them on in “Settings” (設定) in the App, the App sends the following information to Google’s Firebase. Both are off at first. You can turn them off at any time.
+The App sends each of the two kinds of information below to Google’s Firebase only while you have turned on the setting for it under “Settings” (設定) in the App. Both settings are off at first. You can turn them off at any time.
 
 | Item | Information sent | Purpose |
 | --- | --- | --- |
