@@ -2,11 +2,9 @@
 
 [English](./privacy-policy.en.md) / [利用規約](./term-of-services.md)
 
-ソウルアンリーシュの運営は、マージナルゲイン株式会社が引き継ぎました。個人情報の取り扱いは、[マージナルゲイン株式会社のプライバシーポリシー](https://legal.marginalgains.jp/privacy-policy.html)をご覧ください。
-
 ## アプリ「ソウルアンリーシュ」で扱う情報
 
-スマートフォンアプリ「ソウルアンリーシュ」（以下「本アプリ」）では、マージナルゲイン株式会社のプライバシーポリシーに加えて、次のとおり情報を取り扱います。
+スマートフォンアプリ「ソウルアンリーシュ」（以下「本アプリ」）では、[マージナルゲイン株式会社のプライバシーポリシー](https://legal.marginalgains.jp/privacy-policy.html)に加えて、次のとおり情報を取り扱います。
 
 ### ゲームのデータ
 
@@ -40,4 +38,4 @@
 
 Google LLC へ送信した情報は、日本国外のサーバーで処理されることがあります。詳しくは、[Google プライバシーポリシー](https://policies.google.com/privacy)と[Firebase におけるプライバシーとセキュリティ](https://firebase.google.com/support/privacy)をご覧ください。
 
-最終更新日: 2026年12月30日
+最終更新日: 2026年12月31日
