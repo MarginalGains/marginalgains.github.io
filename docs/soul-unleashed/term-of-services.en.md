@@ -3,7 +3,7 @@
 [日本語](./term-of-services.md) / [Privacy Policy](./privacy-policy.en.md)
 {% comment %} 文はアプリの中の利用規約と同じにする。正本は MarginalGains/SoulUnleashed の Glossary.txt「利用規約本文」。 {% endcomment %}
 
-These Terms of Use (hereafter "these terms") establish the conditions of use of Soul Unleashed (hereafter "the app"). In order to use the app you must agree to all the contents of these terms. These terms may be changed at any time. When we change them, we will give notice in advance, in the app or on the web page where these terms are posted, of the changes and the date they take effect. You are deemed to have agreed to the terms as they stand at the time of change.
+These Terms of Use (hereafter "these terms") establish the conditions of use of Soul Unleashed (hereafter "the app"). In order to use the app you must agree to all the contents of these terms. These terms may be changed at any time. We will announce changes and their effective date in advance, in the app or on the terms web page. You are deemed to have agreed to the terms as changed.
 
 The app is provided by MARGINAL GAINS INC. (hereafter "we/us"). The rights to all images, writing, voices, and all other data within the app belong to us and any third parties we designate. However, these rights do not restrict you from personal use (SNS icons, etc.) of your game data (including character appearance, settings, composition, etc).
 
