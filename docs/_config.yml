@@ -10,3 +10,6 @@ defaults:
     values: { lang: en, locale: en_US }
   - scope: { path: "*/*.en.md" }
     values: { lang: en, locale: en_US }
+  # 簡体字版
+  - scope: { path: "*/*.zh-Hans.md" }
+    values: { lang: zh-Hans, locale: zh_CN }

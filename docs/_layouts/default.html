@@ -1,7 +1,9 @@
 {%- comment -%} 英語版は「<名前>.en.md」。ファイル名で言語を判定する {%- endcomment -%}
 {%- assign en = false -%}{%- if page.path contains '.en.' -%}{%- assign en = true -%}{%- endif -%}
+{%- comment -%} 簡体字版は「<名前>.zh-Hans.md」。枠の案内は英語で出す {%- endcomment -%}
+{%- assign zh = false -%}{%- if page.path contains '.zh-Hans.' -%}{%- assign zh = true -%}{%- assign en = true -%}{%- endif -%}
 <!DOCTYPE html>
-<html lang="{% if en %}en{% else %}ja{% endif %}">
+<html lang="{% if zh %}zh-Hans{% elsif en %}en{% else %}ja{% endif %}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
