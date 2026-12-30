@@ -12,7 +12,7 @@ Suihei と「こぐまと偽物の冬」を除くモバイルアプリと、当�
 - [プライバシーポリシー](./privacy-policy.html)([English](./privacy-policy.en.html))
 - [こぐまと偽物の冬 プライバシーポリシー](./winter-plays-pretend/privacy-policy.html)([English](./winter-plays-pretend/privacy-policy.en.html) / [简体中文](./winter-plays-pretend/privacy-policy.zh-Hans.html))
 - [ソウルアンリーシュ プライバシーポリシー](./soul-unleashed/privacy-policy.html)([English](./soul-unleashed/privacy-policy.en.html))。会社共通の[プライバシーポリシー](./privacy-policy.html)に加えて適用されます。
-- [ホップタクティクス プライバシーポリシー](./hop-tactics/privacy-policy.html)([English](./hop-tactics/privacy-policy.en.html))
+- [ホップタクティクス プライバシーポリシー](./hop-tactics/privacy-policy.html)([English](./hop-tactics/privacy-policy.en.html))。会社共通の[プライバシーポリシー](./privacy-policy.html)に加えて適用されます。
 
 ## 利用規約
 

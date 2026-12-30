@@ -26,14 +26,14 @@ For information such as the seller, see the [notice based on the Act on Specifie
 - There are paid Gems, which you buy and receive, and free Gems, which you receive in the game.
 - Gems, and items exchanged for Gems, can be used only in the App. They cannot be exchanged for cash or other things, and cannot be given to other people.
 - Records of Gems and items are stored on your device. **When you delete the App, reset your device, or change devices, the remaining Gems and items are lost and cannot be restored.** They are not included in cloud save either. They also cannot be moved between iOS and Android.
-- Expiration of paid Gems: 【TBD: to be written after the owner decides whether to set an expiration】
+- Paid Gems have no expiration date.
 - Gems that have been used cannot be given back.
 
 ## Article 4 (Returns and Refunds)
 
 - Because of the nature of digital products, we do not accept returns or give refunds after purchase, except where recognized by laws and regulations. Refunds through a store are subject to each store’s rules.
 - If a purchase of paid Gems is refunded or cancelled after you have received them, that amount of Gems is deducted from your remaining Gems. If the remainder is not enough, the shortfall is deducted from the paid Gems you receive next. Nothing is deducted from free Gems, items already exchanged, play records, or stories you have bought.
-- If a purchase of a story or chapter is refunded or cancelled, that story or chapter can no longer be played.
+- If a purchase of a story or chapter is refunded or cancelled, that story or chapter may no longer be playable, except for the part that can be tried for free.
 
 ## Article 5 (Advertisements)
 
@@ -56,16 +56,18 @@ The rights to the App and to the artwork, music, text, and programs in it belong
 
 - We may change the content of the App, and may temporarily stop providing it for reasons such as fixing defects.
 - When we end the provision of the App, 【TBD: how many days in advance notice is given is to be decided by the owner together with the handling of paid Gems】 we will give notice in the App or on the site where these Terms are posted.
+- When we end the provision of the App, the handling of unused paid Gems follows the provisions of laws and regulations where they provide for it.
 
 ## Article 9 (Scope of Liability)
 
 - We do not guarantee that the App is free of defects or that it works on every device.
-- We cannot restore records, Gems, or items lost through causes such as failure or loss of the device or deletion of the App.
-- Even where we are liable to you, our liability is limited to the amount you have paid in the App, except where there is intent or gross negligence on our part. This provision does not apply where it is not permitted under laws and regulations such as the Consumer Contract Act.
+- We cannot restore records, Gems, or items lost for reasons not attributable to us, such as failure or loss of the device or deletion of the App.
+- Even where we are liable to you, our liability is limited to the amount you have paid in the App, except where there is intent or gross negligence on our part.
+- The provisions of this Article do not apply to the extent that they are not permitted under laws and regulations such as the Consumer Contract Act.
 
 ## Article 10 (Revision of These Terms)
 
-We may revise these Terms. When we do, we will give notice on this page. For major changes, we will also give notice in the App.
+We may revise these Terms. When we do, we will give notice on this page, before the effective date, of the revised content and the date on which it takes effect. For major changes, we will also give notice in the App.
 
 ## Article 11 (Governing Law and Jurisdiction)
 

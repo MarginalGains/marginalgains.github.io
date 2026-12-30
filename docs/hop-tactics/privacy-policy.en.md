@@ -2,7 +2,7 @@
 
 [日本語](./privacy-policy.md)
 
-Marginal Gains, Inc. (“we”, “us”) sets out below how we handle users’ information in the smartphone game “Hop Tactics” (Japanese title “ホップタクティクス”; the “App”). This Policy applies to the App in place of the general privacy policy that covers our other apps.
+Marginal Gains, Inc. (“we”, “us”) sets out below how we handle users’ information in the smartphone game “Hop Tactics” (Japanese title “ホップタクティクス”; the “App”). This Policy applies to the App in addition to our company-wide [Privacy Policy](../privacy-policy.en.md). Where the two differ, this Policy takes precedence.
 
 ## Information the App Handles
 
