@@ -7,7 +7,8 @@ These Terms set out the conditions for using the smartphone game “Hop Tactics�
 ## Article 1 (Use of the App)
 
 - You can use the App without registering an account.
-- If you are a minor, please use the App with the consent of your parent or guardian. The same applies when you buy paid products.
+- The App is intended for people aged 13 or older. Children under 13 may not use the App.
+- If you are under 18, please obtain the consent of your parent or guardian (legal representative) to use the App and to buy paid products. When you use the App or make a purchase, you are deemed to have obtained that consent.
 - How we handle users’ information is set out in the [Privacy Policy](./privacy-policy.en.md).
 
 ## Article 2 (Paid Products)
@@ -55,7 +56,7 @@ The rights to the App and to the artwork, music, text, and programs in it belong
 ## Article 8 (Changes to and End of the App)
 
 - We may change the content of the App, and may temporarily stop providing it for reasons such as fixing defects.
-- When we end the provision of the App, 【TBD: how many days in advance notice is given is to be decided by the owner together with the handling of paid Gems】 we will give notice in the App or on the site where these Terms are posted.
+- When we end the provision of the App, we will give notice in the App or on the site where these Terms are posted a reasonable period before the end date.
 - When we end the provision of the App, the handling of unused paid Gems follows the provisions of laws and regulations where they provide for it.
 
 ## Article 9 (Scope of Liability)
@@ -71,7 +72,7 @@ We may revise these Terms. When we do, we will give notice on this page, before 
 
 ## Article 11 (Governing Law and Jurisdiction)
 
-【TBD: a proposal to use Japanese law and the court with jurisdiction over the location of our head office. To be written after the owner decides】
+These Terms are governed by the laws of Japan. The Osaka District Court has exclusive jurisdiction as the court of first instance over any dispute concerning the App or these Terms. However, where the laws of the country or region in which you live provide for consumer protection or for the use of a different court, this Article does not prevent those provisions from applying.
 
 ## Article 12 (Contact)
 
@@ -89,4 +90,4 @@ The original text of these Terms is in Japanese. The English version is prepared
 
 ### Supplementary Provisions
 
-Established on 【TBD: publication date】
+Established on December 31, 2026

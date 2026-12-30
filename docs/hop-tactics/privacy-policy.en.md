@@ -51,7 +51,7 @@ We do not provide users’ information to third parties other than through the s
 
 ## Use by Children
 
-The App is not intended for children under 13. 【TBD: revise if the target age changes】
+The App is intended for people aged 13 or older. We do not knowingly collect information from children under 13.
 
 ## Revisions
 
@@ -71,6 +71,6 @@ Email: <support@marginalgains.jp>
 
 Contact page (Japanese): <https://marginalgains.jp/contact/>
 
-Established: 【TBD: publication date】
+Established: December 31, 2026
 
-Last updated: 【TBD: publication date】
+Last updated: December 31, 2026
