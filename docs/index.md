@@ -13,6 +13,7 @@ Suihei、「こぐまと偽物の冬」、「10分なまえシールプリント
 - [10分なまえシールプリント プライバシーポリシー](./10min-namae-seal/privacy-policy.html)
 - [こぐまと偽物の冬 プライバシーポリシー](./winter-plays-pretend/privacy-policy.html)([English](./winter-plays-pretend/privacy-policy.en.html) / [简体中文](./winter-plays-pretend/privacy-policy.zh-Hans.html))
 - [ソウルアンリーシュ プライバシーポリシー](./soul-unleashed/privacy-policy.html)([English](./soul-unleashed/privacy-policy.en.html))。会社共通の[プライバシーポリシー](./privacy-policy.html)に加えて適用されます。
+- [ホップタクティクス プライバシーポリシー](./hop-tactics/privacy-policy.html)([English](./hop-tactics/privacy-policy.en.html))。会社共通の[プライバシーポリシー](./privacy-policy.html)に加えて適用されます。
 
 ## 利用規約
 
@@ -25,6 +26,7 @@ Suihei、「こぐまと偽物の冬」、「10分なまえシールプリント
 - [セクレア](./secrea/term-of-services.html)([English](./secrea/term-of-services.en.html))
 - [こぐまと偽物の冬](./winter-plays-pretend/term-of-services.html)([English](./winter-plays-pretend/term-of-services.en.html) / [简体中文](./winter-plays-pretend/term-of-services.zh-Hans.html))
 - [ソウルアンリーシュ](./soul-unleashed/term-of-services.html)([English](./soul-unleashed/term-of-services.en.html))
+- [ホップタクティクス](./hop-tactics/term-of-services.html)([English](./hop-tactics/term-of-services.en.html))
 
 ## Suihei
 
