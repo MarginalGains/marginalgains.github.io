@@ -30,16 +30,18 @@ The app, as well as related sites, may be put on halt or terminated with no prio
 
 If the contents of the device the app is installed on are erased, all saved game information (game data, etc) will be erased.
 
-Handling and responsibility of the device and communication expenses, etc., required for use of the app fall on the customer. We do not take any responsibility for latency, interruption, discontinuation, etc., resulting from your device or internet settings.
+Handling and responsibility of the device and communication expenses, etc., required for use of the app fall on the customer. We are not responsible for latency, interruption, discontinuation, etc., of the app arising from causes not attributable to us, such as problems with your device or internet connection.
 
-We do not take any responsibility for the loss of customer data provided or collected by the app. We assume the right to obtain customer information (IP address, access log, device info, etc.) required to provide the app.
+We are not responsible for the loss of customer data provided or collected by the app where the loss arises from causes not attributable to us. We assume the right to obtain customer information (IP address, access log, device info, etc.) required to provide the app.
 
 The customer information detailed above is required only for the provision of this app and its DLC content and sequels, and is not used to identify you.
 
 To improve the app and investigate defects, we use Firebase (Google Analytics, Crashlytics) by Google LLC, and send Google LLC information on app launches and play time, screens opened, game progress (scenes reached, battle results, levels, and use of Lucky Stars), approximate location, purchases, defect records, and your device.
 
-If you have suffered damages by reasons attributable to our responsibility through the use of the app, we assume no liability. However, this does not apply to cases of intent or gross negligence by us.
+Except in cases of our willful misconduct or gross negligence, our liability for damage you suffer in connection with the app is limited to ordinary damage actually incurred, up to the amount you paid us in the app during the six months before the damage occurred (or 1,000 yen if that amount is less than 1,000 yen). We are not liable for damage arising from causes not attributable to us, such as problems with your device or network, or natural disasters.
 
 We do not assume any obligation to improve or repair the defects of the app. However, at our discretion, we may provide an updated version of the app.
+
+Notice of change: On December 31, 2026, we revised the three provisions above on our responsibility (latency or interruption caused by your device or connection, loss of customer data, and compensation for damage). The revised provisions apply from January 15, 2027.
 
 Last updated: December 31, 2026
