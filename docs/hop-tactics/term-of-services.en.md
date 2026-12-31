@@ -8,7 +8,7 @@ These Terms set out the conditions for using the smartphone game “Hop Tactics�
 
 - You can use the App without registering an account.
 - The App is intended for people aged 13 or older. Children under 13 may not use the App.
-- If you are under 18, please obtain the consent of your parent or guardian (legal representative) to use the App and to buy paid products. When you use the App or make a purchase, you are deemed to have obtained that consent.
+- If you are under 18, please obtain the consent of your parent or guardian (legal representative) in advance to use the App and to buy paid products.
 - How we handle users’ information is set out in the [Privacy Policy](./privacy-policy.en.md).
 
 ## Article 2 (Paid Products)
@@ -28,6 +28,7 @@ For information such as the seller, see the [notice based on the Act on Specifie
 - Gems, and items exchanged for Gems, can be used only in the App. They cannot be converted into cash or other property, and cannot be given to other people.
 - Records of Gems and items are stored on your device. **When you delete the App, reset your device, or change devices, the remaining Gems and items are lost and cannot be restored.** They are not included in cloud save either. They also cannot be moved between iOS and Android.
 - Paid Gems have no expiration date.
+- When you use Gems, free Gems are used first.
 - Gems that have been used cannot be restored.
 
 ## Article 4 (Returns and Refunds)
@@ -63,12 +64,12 @@ The rights to the App and to the artwork, music, text, and programs in it belong
 
 - We do not guarantee that the App is free of defects or that it works on every device.
 - We cannot restore records, Gems, or items lost for reasons not attributable to us, such as failure or loss of the device or deletion of the App.
-- Even where we are liable to you, our liability is limited to the amount you have paid in the App, except where there is intent or gross negligence on our part.
-- The provisions of this Article do not apply to the extent that they are not permitted under laws and regulations such as the Consumer Contract Act.
+- Where we are liable to compensate you for damage, except where there is intent or gross negligence on our part, our liability is limited to ordinary damage you actually incurred, up to the amount you have paid in the App (or 1,000 yen if that amount is less than 1,000 yen).
+- We are not liable for damage you incur for reasons not attributable to us, such as problems with your device or connection, failures of third-party services such as the stores, or natural disasters.
 
 ## Article 10 (Revision of These Terms)
 
-We may revise these Terms. When we do, we will give notice on this page, before the effective date, of the revised content and the date on which it takes effect. For major changes, we will also give notice in the App.
+We may revise these Terms. When we do, we will give notice on this page, before the effective date, of the revised content and the date on which it takes effect.
 
 ## Article 11 (Governing Law and Jurisdiction)
 
@@ -91,3 +92,5 @@ The original text of these Terms is in Japanese. The English version is prepared
 ### Supplementary Provisions
 
 Established on December 31, 2026
+
+Revised on January 1, 2027 (Articles 1, 3, 9 and 10)
