@@ -58,9 +58,9 @@ Where the law requires consent, we ask for your consent regarding ads through a 
 
 ## Records Sent If You Choose “Share”
 
-After you have finished a journey once, the App asks you one time whether to share play records and error reports. Nothing is sent by default. Only if you choose “Share”, the App sends the following information to Google Analytics for Firebase and Firebase Crashlytics, provided by Google LLC:
+Before your first journey begins, the App asks you one time whether to share play records and error reports. Nothing is sent by default. Only if you choose “Share”, the App sends the following information to Google Analytics for Firebase and Firebase Crashlytics, provided by Google LLC:
 
-- **Play records**: which book you opened, the chapter you reached, wins and losses, difficulty, cards you were offered, the cards, trades and lessons you chose, whether you watched an ad and the result, the IDs of products you viewed, and your display language. When you buy an item, the product ID, name, price, currency and quantity may also be sent.
+- **Play records**: which book you opened, the chapter you reached, wins and losses, difficulty, cards you were offered, the cards, trades and lessons you chose, whether you watched an ad and the result, the IDs of products you viewed and where you opened the offer, whether you started a purchase and how it ended, and your display language. When you buy an item, the product ID, name, price, currency and quantity may also be sent.
 - **Error reports**: the screen where a problem occurred, the operation in progress and details of how the App ended.
 - **Information the services process automatically**: device model, OS version, app version, language, the approximate region inferred from your IP address, and an ID assigned to each installation of the App.
 
