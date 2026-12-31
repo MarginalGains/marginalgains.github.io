@@ -32,9 +32,9 @@ The following terms used in these Terms shall have the meanings set forth in the
 
 ## Article 3 (Eligibility)
 
-The Service is intended for people aged 13 or over. People under 13 may not use the Service.
+The Service may be used by people of all ages, including children.
 
-A User under 18 shall obtain the consent of a parent or other legal guardian to use the Service and to purchase Paid Content. If a User under 18 uses the Service or purchases Paid Content, the User shall be deemed to have obtained such consent.
+A User under 18 must obtain the consent of a parent or other legal guardian in advance to use the Service and to purchase Paid Content. Where a child uses the Service, a parent or guardian should read these Terms and the Privacy Policy, and make settings and purchases together with the child.
 
 ## Article 4 (Content of the Service)
 
@@ -64,7 +64,7 @@ Purchased Paid Content is tied to the Store account used for the purchase. On de
 
 Use of Paid Content may require communication to check the status of the purchase. If communication remains unavailable, purchased Paid Content may be temporarily unavailable.
 
-The Company will not refund any amounts paid, except as required by applicable laws and regulations or where the Store grants a refund. If a refund or cancellation is made by the Store, the relevant Paid Content will no longer be available.
+The Company will not refund any amounts paid, except as required by applicable laws and regulations or where the Store grants a refund. If a refund or cancellation is made by the Store, the relevant Paid Content may no longer be available.
 
 Purchases by minors are governed by Article 3.
 
@@ -74,7 +74,7 @@ The App displays third-party video advertisements when the User chooses to watch
 
 If the User watches an advertisement to the end, the User may receive the prescribed reward within the App. Depending on the communications environment, advertisement inventory, or other circumstances, an advertisement may not be available or a reward may not be received, and the Company makes no guarantee in this regard.
 
-Except in cases of the Company’s willful misconduct or gross negligence, the Company assumes no responsibility for the content of advertisements or for any damage incurred by Users arising from transactions with advertisers.
+The content of advertisements is provided by the advertisers, and the Company does not guarantee that content. The Company is not liable for damage incurred by Users in connection with transactions with advertisers where such damage arises from causes not attributable to the Company.
 
 ## Article 8 (Handling of Data)
 
@@ -118,19 +118,19 @@ If a User falls under any of the items of the preceding paragraph, the Company m
 
 The Company may temporarily interrupt all or part of the Service without prior notice to Users in the event of maintenance, failures, suspension of third-party services, natural disasters, or other unavoidable circumstances.
 
-The Company may terminate the provision of all or part of the Service at its own convenience. When terminating the entire Service, the Company shall give notice a reasonable period before the date of termination by posting within the App or by other methods the Company deems appropriate.
+The Company may terminate the provision of all or part of the Service at its own convenience. When terminating the entire Service, the Company shall give notice a reasonable period before the date of termination by posting on the web page where these Terms are published or by other methods the Company deems appropriate.
 
 After termination of the Service, the Service, including purchased Paid Content, may no longer be available. In such case, the Company will not refund any amounts paid, except as required by applicable laws and regulations.
 
 ## Article 12 (Disclaimer)
 
-To the maximum extent permitted by applicable laws and regulations, the Company makes no warranty whatsoever, whether express or implied, with respect to the Service, including as to its completeness, accuracy, usefulness, fitness for a particular purpose, freedom from defects, uninterrupted availability, or that Save Data will not be lost.
+The Company does not warrant the completeness, accuracy, or usefulness of the Service, its fitness for a particular purpose, that it is free from defects, that it will be available without interruption, or that Save Data will not be lost.
 
-To the maximum extent permitted by applicable laws and regulations, the Company shall not be liable to compensate for any damage incurred by Users in connection with the Service, including damage arising from the interruption, suspension, termination, unavailability, or modification of the Service, loss of Save Data, failure of devices, or events attributable to third-party services (including the Stores, iCloud, Google Play Games Services, and advertising services).
+The Company is not liable for damage incurred by Users that arises from causes not attributable to the Company, such as problems with the User’s device or communications environment, failures of third-party services (including the Stores, iCloud, Google Play Games Services, and advertising services), or natural disasters.
 
-Except where damage is incurred by a User due to the Company’s willful misconduct or gross negligence, the Company’s liability for damages to a User shall be limited to ordinary and direct damage actually incurred, up to the total amount paid by the User in connection with the Service during the twelve months preceding the date on which the event giving rise to the damage occurred (or zero if the User has made no payment).
+Where the Company is liable to a User for damages, except in cases of the Company’s willful misconduct or gross negligence, its liability shall be limited to ordinary damage actually incurred by the User, up to the total amount paid by the User in connection with the Service during the twelve months before the date on which the damage occurred (or 1,000 yen if that amount is less than 1,000 yen).
 
-Some countries or regions do not allow the exclusion of warranties or the limitation of liability under their laws. In such cases, the disclaimers and limitations of liability in this Article shall apply only to the extent permitted by applicable laws and regulations, and nothing in these Terms limits any statutory rights that Users have as consumers.
+Where the laws of the country or region in which a User resides do not allow the exclusion of warranties or the limitation of liability, nothing in these Terms limits any statutory rights that the User has as a consumer.
 
 ## Article 13 (App Store Provisions)
 
@@ -150,7 +150,7 @@ The User represents and warrants that (i) the User is not located in a country t
 
 ## Article 14 (Amendment of These Terms)
 
-The Company may amend these Terms when the Company deems it necessary. When amending these Terms, the Company shall announce the details of the amendment and its effective date a reasonable period before the effective date, by posting within the App or by other methods the Company deems appropriate.
+The Company may amend these Terms when the Company deems it necessary. When amending these Terms, the Company shall announce the details of the amendment and its effective date a reasonable period before the effective date, by posting on the web page where these Terms are published or by other methods the Company deems appropriate.
 
 The amended Terms shall take effect from the effective date specified in such announcement.
 
@@ -179,3 +179,5 @@ The product names and service names mentioned in these Terms are trademarks or r
 ### Supplementary Provisions
 
 Established on December 31, 2026
+
+Amended on January 1, 2027 (Articles 3, 6, 7, 11, 12 and 14)
