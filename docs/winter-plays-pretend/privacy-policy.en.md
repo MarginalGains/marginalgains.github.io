@@ -16,7 +16,7 @@ We comply with the Act on the Protection of Personal Information of Japan, other
 
 ## Age
 
-The App may be used by people of all ages, including children. If you are under 18, please decide together with a parent or guardian whether to use the App, make purchases and share records. Where a child uses the App, a parent or guardian should make these choices.
+The App is intended for people aged 13 or over. People under 13 may not use it. If you are under 18, please decide together with a parent or guardian whether to use the App, make purchases and share records.
 
 ## Information Stored on Your Device
 
@@ -128,7 +128,7 @@ You may ask us to disclose, correct, delete or stop using the information we hol
 
 ## Children’s Privacy
 
-Children may use the App. The App does not collect names, addresses, email addresses, phone numbers, photos or precise location. Play records and error reports are sent only if “Share” is chosen. Ads are requested under child-directed treatment: no advertising identifiers, no personalization, and only content suitable for all ages. Sending can be stopped in Settings under Share play records. A parent or guardian may ask us, at the contact below, to delete a child’s records, and we will respond to the extent that we can identify which records they are.
+The App is not intended for children under 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided information to us, please contact us and we will take appropriate steps, such as deleting it.
 
 ## Changes to This Policy
 
