@@ -32,9 +32,9 @@ The following terms used in these Terms shall have the meanings set forth in the
 
 ## Article 3 (Eligibility)
 
-The Service is intended for people aged 13 or over. People under 13 may not use the Service.
+The Service may be used by people of all ages, including children.
 
-A User under 18 must obtain the consent of a parent or other legal guardian in advance to use the Service and to purchase Paid Content.
+A User under 18 must obtain the consent of a parent or other legal guardian in advance to use the Service and to purchase Paid Content. Where a child uses the Service, a parent or guardian should read these Terms and the Privacy Policy, and make settings and purchases together with the child.
 
 ## Article 4 (Content of the Service)
 
