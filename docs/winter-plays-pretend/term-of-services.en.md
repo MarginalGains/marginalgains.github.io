@@ -46,7 +46,7 @@ Users shall prepare, at their own expense and responsibility, the devices, commu
 
 ## Article 5 (Save Data)
 
-Save Data is stored on the User’s device. If Save Data is lost due to deletion of the App, failure or loss of the device, change of device, or any other cause, the Company has no obligation to restore it.
+Save Data is stored on the User’s device. If Save Data is lost due to deletion of the App, failure or loss of the device, change of device, or any other cause not attributable to the Company, the Company has no obligation to restore it.
 
 The App has a function that keeps a copy in iCloud of Apple Inc. or Google Play Games Services of Google LLC in order to sync Save Data between devices that use the same account. This function relies on third-party services, and the Company does not guarantee that the copy will always be stored or can be restored. Save Data cannot be transferred between devices running different operating systems.
 
@@ -128,7 +128,7 @@ The Company does not warrant the completeness, accuracy, or usefulness of the Se
 
 The Company is not liable for damage incurred by Users that arises from causes not attributable to the Company, such as problems with the User’s device or communications environment, failures of third-party services (including the Stores, iCloud, Google Play Games Services, and advertising services), or natural disasters.
 
-Where the Company is liable to a User for damages, except in cases of the Company’s willful misconduct or gross negligence, its liability shall be limited to ordinary damage actually incurred by the User, up to the total amount paid by the User in connection with the Service during the twelve months before the date on which the damage occurred (or 1,000 yen if that amount is less than 1,000 yen).
+Where the Company is liable to a User for damages, except in cases of the Company’s willful misconduct or gross negligence, its liability shall be limited to ordinary damage actually incurred by the User, up to the total amount paid by the User in connection with the Service during the twelve months up to and including the date on which the damage occurred (or 1,000 yen if that amount is less than 1,000 yen).
 
 Where the laws of the country or region in which a User resides do not allow the exclusion of warranties or the limitation of liability, nothing in these Terms limits any statutory rights that the User has as a consumer.
 
@@ -180,4 +180,4 @@ The product names and service names mentioned in these Terms are trademarks or r
 
 Established on December 31, 2026
 
-Amended on January 1, 2027 (Articles 3, 6, 7, 11, 12 and 14)
+Amended on January 1, 2027 (Articles 3, 5, 6, 7, 11, 12 and 14)

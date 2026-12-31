@@ -128,7 +128,7 @@ You may ask us to disclose, correct, delete or stop using the information we hol
 
 ## Children’s Privacy
 
-Children may use the App. The App does not collect names, addresses, email addresses, phone numbers, photos or precise location. Play records and error reports are sent only if “Share” is chosen. Ads are requested under child-directed treatment: no advertising identifiers, no personalization, and only content suitable for all ages. A parent or guardian may ask us, at the contact below, to stop sending or to delete a child’s records.
+Children may use the App. The App does not collect names, addresses, email addresses, phone numbers, photos or precise location. Play records and error reports are sent only if “Share” is chosen. Ads are requested under child-directed treatment: no advertising identifiers, no personalization, and only content suitable for all ages. Sending can be stopped in Settings under Share play records. A parent or guardian may ask us, at the contact below, to delete a child’s records, and we will respond to the extent that we can identify which records they are.
 
 ## Changes to This Policy
 
