@@ -55,7 +55,7 @@ The App is intended for people aged 13 or older. We do not knowingly collect inf
 
 ## Revisions
 
-When we revise this Policy, we will give notice on this page.
+When we revise this Policy, we will give notice on this page. For major changes, we will also give notice in the App.
 
 ## Language
 
