@@ -42,6 +42,6 @@ Except in cases of our willful misconduct or gross negligence, our liability for
 
 We do not assume any obligation to improve or repair the defects of the app. However, at our discretion, we may provide an updated version of the app.
 
-Notice of change: On December 31, 2026, we revised the three provisions above on our responsibility (latency or interruption caused by your device or connection, loss of customer data, and compensation for damage). The revised provisions apply from January 15, 2027.
+Notice of change: On January 1, 2027, we revised the three provisions above on our responsibility (latency or interruption caused by your device or connection, loss of customer data, and compensation for damage). The revised provisions apply from January 2, 2027.
 
-Last updated: December 31, 2026
+Last updated: January 1, 2027
