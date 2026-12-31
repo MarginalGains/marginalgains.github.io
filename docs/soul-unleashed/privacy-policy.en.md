@@ -8,7 +8,7 @@ In addition to the [Privacy Policy of Marginal Gains, Inc.](https://legal.margin
 
 ### Game data
 
-Your game data, such as character names and adventure records, is stored on your device. It is not sent to us or to any third party.
+Your game data, such as character names and adventure records, is stored on your device. Except for the information listed under “Usage and crash information” below, it is not sent to us or to any third party.
 
 ### Usage and crash information
 
