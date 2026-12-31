@@ -19,7 +19,7 @@ On the iOS version, purchases are confirmed on the device against the App Store 
 
 ## Sending Information to Third Parties for Ads
 
-The App shows a video ad when you choose “Watch an ad” (広告を見る). We use Google’s advertising service (AdMob) to deliver ads. When the App starts, or when you open Settings or the shop, it asks Google for your ad consent settings.
+The App shows a video ad when you choose “Watch an ad” (広告を見る). We use Google’s advertising service (AdMob) to deliver ads. At times such as when the App starts or when you open Settings or the shop, it asks Google for your ad consent settings.
 
 | Recipient | Information sent | Purpose |
 | --- | --- | --- |
@@ -35,10 +35,10 @@ The App sends each of the two kinds of information below to Google’s Firebase 
 
 | Item | Information sent | Purpose |
 | --- | --- | --- |
-| Play data | Launches, the type of device, the version of the App, the number and version of the official island, the story you are playing, the faction and difficulty you chose, how the battle was started, whether the record could be saved, the start, resumption, suspension and end of battles and their times, wins and losses, the number of days, the size of your territory, play time, random identifiers created for each battle and for each period of consent, an identifier created for each app, the fact that you opened the shop, the IDs of products you viewed, the fact that you started a purchase and its result (such as bought, cancelled, awaiting approval, or failed), what Gems were used for and how many, and the type and result of a bonus that you receive by watching an ad. On the iOS version, when you make a purchase, transaction information such as the product, amount and currency is also sent | To improve the difficulty and playability of the islands, and to review the shop and its products |
+| Play data | Launches, the type of device, the version of the App, the number and version of the official island, the story you are playing, the faction and difficulty you chose, how the battle was started, whether the record could be saved, the start, resumption, suspension and end of battles and their times, wins and losses, the number of days, the size of your territory, play time, random identifiers created for each battle and for each period of consent, an identifier created for each app, the fact that you opened the shop, the IDs of products you viewed, the fact that you started a purchase and its result (such as bought, cancelled, awaiting approval, or failed), what Gems were used for and how many, the type and result of a bonus that you receive by watching an ad, and for purchases: the product, price, currency and quantity (on Android, also the product, amount, currency and quantity of refunded purchases) | To improve the difficulty and playability of the islands, and to review the shop and its products |
 | Crash reports | How the App was running and information about the device at the time of an abnormal termination | To fix defects |
 
-The contents of your save data, proof of purchases, the advertising ID, and text you have entered are not sent. When you turn a setting off, the App stops recording from then on and asks for anything not yet sent to be deleted. Information that has already been sent cannot be withdrawn.
+The contents of your save data, the advertising ID, and text you have entered are not sent. Neither we nor Firebase receive your card or other payment details. Purchase records are created by Google’s Firebase from Google Play or App Store purchase information. When you turn a setting off, the App stops recording from then on and asks for anything not yet sent to be deleted. Information that has already been sent cannot be withdrawn.
 
 ## Provision to Third Parties
 
