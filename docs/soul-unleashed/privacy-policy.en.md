@@ -8,7 +8,7 @@ In addition to the [Privacy Policy of Marginal Gains, Inc.](https://legal.margin
 
 ### Game data
 
-Your game data, such as character names and adventure records, is stored on your device. It is not sent to us or to any third party.
+Your game data, such as character names and adventure records, is stored on your device. Except for the information listed under “Usage and crash information” below, it is not sent to us or to any third party.
 
 ### Usage and crash information
 
@@ -16,6 +16,7 @@ Some Android versions of the App include Google Analytics for Firebase and Fireb
 
 - First launch, launches, play time, and app updates
 - Screens opened
+- Game progress (scenes reached, battle results, levels, and use of Lucky Stars)
 - In-app purchases (product and price)
 - Defect records (where the defect occurred and the state of the App and device at that time). Records of defects that occurred before you agreed are sent after you agree
 - Device information such as model, OS version, and language settings
@@ -38,4 +39,4 @@ Google LLC retains this information until we request its deletion, and removes i
 
 Information sent to Google LLC may be processed on servers outside Japan. For details, see the [Google Privacy Policy](https://policies.google.com/privacy) and [Privacy and Security in Firebase](https://firebase.google.com/support/privacy).
 
-Last updated: December 30, 2026
+Last updated: December 31, 2026

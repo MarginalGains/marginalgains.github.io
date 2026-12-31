@@ -36,7 +36,7 @@ We do not take any responsibility for the loss of customer data provided or coll
 
 The customer information detailed above is required only for the provision of this app and its DLC content and sequels, and is not used to identify you.
 
-To improve the app and investigate defects, we use Firebase (Google Analytics, Crashlytics) by Google LLC, and send Google LLC information on app launches and play time, screens opened, approximate location, purchases, defect records, and your device.
+To improve the app and investigate defects, we use Firebase (Google Analytics, Crashlytics) by Google LLC, and send Google LLC information on app launches and play time, screens opened, game progress (scenes reached, battle results, levels, and use of Lucky Stars), approximate location, purchases, defect records, and your device.
 
 If you have suffered damages by reasons attributable to our responsibility through the use of the app, we assume no liability. However, this does not apply to cases of intent or gross negligence by us.
 
