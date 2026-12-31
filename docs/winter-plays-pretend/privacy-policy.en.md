@@ -20,16 +20,18 @@ The App is intended for people aged 13 or over. People under 13 may not use it. 
 
 ## Information Stored on Your Device
 
-Your bookmark (the state of a journey in progress), completed books, lessons, collected items and settings are stored on your device. They are not sent to our server. Deleting the App from your device also deletes these records. Records included in a device backup are handled according to your device and operating system settings.
+Your bookmark (the state of a journey in progress), completed books, lessons, collected items and settings are stored on your device. They are not sent to our server. Deleting the App from your device also deletes these records. Records included in a device backup are handled according to your device and operating system settings (the Android version is set to be excluded from device backups).
+
+On Android, so that purchased books and trades can be opened while offline, the App also stores on your device the products that have been checked, a matching value derived from the purchase token, and the time of the check.
 
 ## Records Synced Between Your Devices
 
-To let you continue on other devices that use the same account, the App keeps a copy of your bookmark, completed books, lessons and collected items. The copy is stored in iCloud, provided by Apple Inc., on iPhone and iPad, and in Google Play Games Services, provided by Google LLC, on Android. It includes your chosen display language. It does not include your sound settings, your answer about sharing records or your purchases. It is not sent to our server.
+To let you continue on other devices that use the same account, the App keeps a copy of your bookmark, completed books, lessons and collected items. The copy is stored in iCloud, provided by Apple Inc., on iPhone and iPad, and in Google Play Games Services, provided by Google LLC, on Android. It includes your chosen display language, achievements, counts of attempts and battles, a copy of the journey you did not choose, and the time the contents last changed. A journey for which records were shared also keeps the number of records sent. It does not include your sound settings, your answer about sharing records or your purchases. It is not sent to our server.
 
 - Apple holds the iCloud copy in your account. We cannot see it.
 - The Google Play Games Services copy is labelled with the cover of your current book and your progress. Google checks your games account and also collects usage and diagnostic data for Google Play Games Services.
 
-This feature is on by default. To stop it, go to Settings, open Sync devices and choose This device only. The App then stops reading and writing the copy. On Android, it no longer connects to Google Play Games Services from the next launch. To erase the copy too, do that on the same page before you choose This device only. Erasing the copy leaves the records on your device. You can also delete the App’s data in the Google Play Games settings.
+This feature is on by default. To stop it, go to Settings, open Sync devices and choose This device only. The App then stops reading and writing the copy. On iPhone and iPad, the operating system may continue to keep the existing iCloud copy in sync between your devices. On Android, it no longer connects to Google Play Games Services from the next launch. To erase the copy too, do that on the same page before you choose This device only. Erasing the copy leaves the records on your device. You can also delete the App’s data in the Google Play Games settings.
 
 ## Purchase Checks
 
@@ -49,9 +51,9 @@ When you open Store & ads in Settings, reach a fork in the path or fight a battl
 - interactions with ads, such as views and taps; and
 - diagnostic information about errors and performance.
 
-Google uses this information for purposes such as ad delivery, measurement, analytics and fraud prevention. The App does not use advertising identifiers (the Android advertising ID or Apple’s IDFA). Personalized ads are turned off, and the App requests only ads with content suitable for all ages.
+Google uses this information for purposes such as ad delivery, measurement, analytics and fraud prevention. The App does not use advertising identifiers (the Android advertising ID or Apple’s IDFA). Personalized ads are turned off, and the App requests only ads with content suitable for all ages. The App also tells Google to treat every user as a child, regardless of age.
 
-Where the law requires consent, we ask for your consent regarding ads through a form provided by Google’s User Messaging Platform (UMP). When Ad privacy options appears in Store & ads, you can review your choice there at any time.
+Where the law requires consent, we may ask for your consent regarding ads through a form provided by Google’s User Messaging Platform (UMP). Because the App tells Google to treat users as under the age of consent, this form may not be shown. When Ad privacy options appears in Store & ads, you can review your choice there at any time.
 
 - Google Privacy Policy: <https://policies.google.com/privacy>
 - How Google uses data for advertising: <https://policies.google.com/technologies/ads>
@@ -60,9 +62,9 @@ Where the law requires consent, we ask for your consent regarding ads through a 
 
 Before your first journey begins, the App asks you one time whether to share play records and error reports. Nothing is sent by default. Only if you choose “Share”, the App sends the following information to Google Analytics for Firebase and Firebase Crashlytics, provided by Google LLC:
 
-- **Play records**: which book you opened, the chapter you reached, wins and losses, difficulty, cards you were offered, the cards, trades and lessons you chose, whether you watched an ad and the result, the IDs of products you viewed and where you opened the offer, whether you started a purchase and how it ended, and your display language. When you buy an item, the product ID, name, price, currency and quantity may also be sent.
-- **Error reports**: the screen where a problem occurred, the operation in progress and details of how the App ended.
-- **Information the services process automatically**: device model, OS version, app version, language, the approximate region inferred from your IP address, and an ID assigned to each installation of the App.
+- **Play records**: which book you opened, when a journey starts, is abandoned or is finished, whether you continued or set out again, the chapter you reached, wins and losses, the number of wins on that journey, the opponent and whether it was a boss, a range for the number of turns taken, difficulty, cards you were offered, the cards, trades and lessons you chose, whether a card was upgraded, whether you watched an ad and the result, where you chose the ad, the IDs of products you viewed and where you opened the offer, whether you started a purchase and how it ended, and your display language. When you buy an item, the product ID, name, price, currency and quantity may also be sent.
+- **Error reports**: the screen where a problem occurred, the operation in progress, details of how the App ended, the book and chapter at that time, the display language, the app version, the error message with personal information masked, and the location of the operation (file name and line).
+- **Information the services process automatically**: first launch, usage time, app and OS updates, free memory and storage, screen orientation, device model, OS version, app version, language, the approximate region inferred from your IP address, and an ID assigned to each installation of the App.
 
 These records exclude your name, contact details, credit card number, purchase tokens, advertising identifiers and the contents of your bookmark. We use them as statistics to improve the game and fix problems, and not to identify individuals.
 
@@ -144,4 +146,4 @@ Email: <info@marginalgains.jp>
 
 Established: December 31, 2026
 
-Last updated: December 31, 2026
+Last updated: January 1, 2027
