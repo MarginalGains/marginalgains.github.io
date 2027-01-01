@@ -7,8 +7,8 @@ Marginal Gains, Inc. (“we”, “us”) sets out below how we handle your info
 ## Summary
 
 - The App does not ask you to create an account. No screen asks for your name, address, email address or phone number.
-- You decide whether to share play records and error reports with us. Choosing “Don’t share” leaves the game itself unchanged.
-- Purchase checks, ad preparation and syncing between your devices run separately from that choice. Each is described below, together with how to stop it.
+- On Android in some countries and regions, including Japan, we tell you about play records and error reports and then send them by default. Everywhere else, we ask whether you want to share them. Either way, you can stop at any time in Settings, and the game itself stays the same.
+- Checking purchases, checking for news, preparing ads and syncing between your devices run separately from that choice. The sections below describe each one and the settings you can change.
 
 ## Compliance with Laws
 
@@ -20,13 +20,13 @@ The App is intended for people aged 13 or over. People under 13 may not use it. 
 
 ## Information Stored on Your Device
 
-Your bookmark (the state of a journey in progress), completed books, lessons, collected items and settings are stored on your device. They are not sent to our server. Deleting the App from your device also deletes these records. Records included in a device backup are handled according to your device and operating system settings (the Android version is set to be excluded from device backups).
+Your bookmark (the state of a journey in progress), completed books, lessons, collected items, news records (such as the list received, the news you have read and the gifts you have claimed) and settings are stored on your device. They are not sent to our server. Deleting the App from your device also deletes these records. Records included in a device backup are handled according to your device and operating system settings (the Android version is set to be excluded from device backups).
 
 On Android, so that purchased books and trades can be opened while offline, the App also stores on your device the products that have been checked, a matching value derived from the purchase token, and the time of the check.
 
 ## Records Synced Between Your Devices
 
-To let you continue on other devices that use the same account, the App keeps a copy of your bookmark, completed books, lessons and collected items. The copy is stored in iCloud, provided by Apple Inc., on iPhone and iPad, and in Google Play Games Services, provided by Google LLC, on Android. It includes your chosen display language, achievements, counts of attempts and battles, a copy of the journey you did not choose, and the time the contents last changed. A journey for which records were shared also keeps the number of records sent. It does not include your sound settings, your answer about sharing records or your purchases. It is not sent to our server.
+To let you continue on other devices that use the same account, the App keeps a copy of your bookmark, completed books, lessons and collected items. The copy is stored in iCloud, provided by Apple Inc., on iPhone and iPad, and in Google Play Games Services, provided by Google LLC, on Android. It includes your chosen display language, your news records, achievements, counts of attempts and battles, a copy of the journey you did not choose, and the time the contents last changed. A journey for which records were shared also keeps the number of records sent. It does not include your sound settings, your answer about sharing records or your purchases. It is not sent to our server.
 
 - Apple holds the iCloud copy in your account. We cannot see it.
 - The Google Play Games Services copy is labelled with the cover of your current book and your progress. Google checks your games account and also collects usage and diagnostic data for Google Play Games Services.
@@ -39,6 +39,12 @@ When you launch or return to the App, it asks the store for prices and the statu
 
 - **Android**: The App sends the product IDs and purchase tokens of completed and pending purchases to our server, which verifies them with Google Play. If you have no purchases, it sends an empty list. While a purchase is awaiting payment or acknowledgement, we store its token in encrypted form. After verification we keep a value derived from the token (a hash) to recognise the same purchase, together with the product, purchase status and timestamps. Neither the token nor a person can be identified from this value. The IP address that reaches us with each request is used only to check that requests are not excessive; we keep no per-request access logs.
 - **iPhone and iPad**: The App checks the purchase records issued by Apple on your device. They are not sent to our server.
+
+## News and Gifts
+
+When you launch the App, or return to it some time after the last download, it downloads a list of news and gifts from our server. The server runs on services provided by Cloudflare, Inc.
+
+This request does not include any ID for you or your device, or anything about how you play. As with any internet connection, your IP address and general connection details, such as the type of operating system, reach the server. We do not record them, and we do not identify who has received the news.
 
 ## Ads
 
@@ -58,17 +64,26 @@ Where the law requires consent, we may ask for your consent regarding ads throug
 - Google Privacy Policy: <https://policies.google.com/privacy>
 - How Google uses data for advertising: <https://policies.google.com/technologies/ads>
 
-## Records Sent If You Choose “Share”
+## Play Records and Error Reports
 
-Before your first journey begins, the App asks you one time whether to share play records and error reports. Nothing is sent by default. Only if you choose “Share”, the App sends the following information to Google Analytics for Firebase and Firebase Crashlytics, provided by Google LLC:
+To improve the game and fix problems, the App sends play records to Google Analytics for Firebase and error reports to Firebase Crashlytics. Google LLC provides both services. It processes play records to give us usage statistics and analysis, and error reports so that we can investigate problems and their causes.
 
-- **Play records**: which book you opened, when a journey starts, is abandoned or is finished, whether you continued or set out again, the chapter you reached, wins and losses, the number of wins on that journey, the opponent and whether it was a boss, a range for the number of turns taken, difficulty, cards you were offered, the cards, trades and lessons you chose, whether a card was upgraded, whether you watched an ad and the result, where you chose the ad, the IDs of products you viewed and where you opened the offer, whether you started a purchase and how it ended, and your display language. When you buy an item, the product ID, name, price, currency and quantity may also be sent.
-- **Error reports**: the screen where a problem occurred, the operation in progress, details of how the App ended, the book and chapter at that time, the display language, the app version, the error message with personal information masked, and the location of the operation (file name and line).
-- **Information the services process automatically**: first launch, usage time, app and OS updates, free memory and storage, screen orientation, device model, OS version, app version, language, the approximate region inferred from your IP address, and an ID assigned to each installation of the App.
+How this starts depends on your country or region and your device.
+
+- **Where you choose**: iPhone, iPad, and any Android device not covered by the next item. Before your first journey, the App asks whether you want to share these records. It sends them only if you choose to share them.
+- **Where we tell you and send by default**: Android devices that the App identifies as being in Japan, Australia, New Zealand or Hong Kong. The screen before your first journey tells you about these records. Sending starts only after you tap to begin, and none of these records are sent before you are told. From December 1, 2027, the App asks users in Australia to choose instead.
+
+On Android, each time you launch or return to the App, it works out your country or region on your device, from its region setting, time zone and mobile carrier country code. It does not contact us or Google to do this. If the App cannot tell, or if these do not match, it asks you to choose. If a device that sends by default later points to another country or region, the App stops sending the next time you launch or return to it. Depending on the new country or region, it then tells you again or asks you to choose. A choice you have made yourself stays in effect even if your country or region changes.
+
+The App sends the following information.
+
+- **Play records**: which book you opened and whether you resumed a journey; when you start, restart, quit or finish a journey; difficulty, the chapter you reached, wins and losses, the number of wins on that journey, your opponents and whether they were bosses, and the range of turns taken; reward cards you were offered and whether they were upgraded, the cards you chose or passed over, and the trades and lessons you chose; where you chose to watch an ad and the result; the IDs of products you viewed and where you opened the offer, the IDs of products you started to buy or bought, and how the purchase ended; and your display language. When you buy an item, its name, price, currency and quantity may also be sent.
+- **Error reports**: the screen, book and chapter where a problem occurred, the operation in progress, your display language, the app version, the error message with personal information masked, where in the program it occurred (file name and line), and information about crashes and times when the App stopped responding.
+- **Information the services process automatically**: Google Analytics processes the device model, OS and app versions, device language, the approximate region inferred from your IP address, an ID for each installation of the App, the first launch, when and how long you use the App, app and OS updates, and information about app removal and crashes. Firebase Crashlytics processes the device model, OS and app versions, free memory and storage, screen orientation and an ID for each installation.
 
 These records exclude your name, contact details, credit card number, purchase tokens, advertising identifiers and the contents of your bookmark. We use them as statistics to improve the game and fix problems, and not to identify individuals.
 
-To stop, go to Settings, open Share play records and choose Don’t share. The App stops sending new records and deletes the Analytics ID. It may take until the next launch to turn off automatic error reporting and delete unsent reports from your device. This cannot recall records already sent or in transit. It leaves purchase checks and ad-related communication unchanged.
+To stop, go to Settings, open Share play records and choose Don’t share. The App stops sending new records and resets the Analytics data and ID on your device. It may take until the next launch to stop recording errors automatically and delete unsent reports from your device. This cannot recall records already sent or in transit. It does not affect purchase checks, news or ad-related communication.
 
 - Privacy and Security in Firebase: <https://firebase.google.com/support/privacy>
 
@@ -77,8 +92,9 @@ To stop, go to Settings, open Share play records and choose Don’t share. The A
 We use the information described above for the following purposes:
 
 - to provide the books and trades you have purchased, restore purchases and apply refunds;
+- to deliver news and gifts;
 - to prevent fraudulent purchases and misuse;
-- to improve the game and fix problems (if you choose “Share”); and
+- to improve the game and fix problems (where play records and error reports are sent); and
 - to respond to inquiries.
 
 ## Retention
@@ -103,7 +119,7 @@ We do not provide your information to third parties without your consent, except
 - where we disclose information that cannot identify individuals, such as statistically processed data; or
 - where we entrust handling to a contractor to the extent necessary to achieve the purposes of use.
 
-We entrust the operation of the purchase verification server to Cloudflare, Inc. and the processing of play records and error reports to Google LLC. Information relating to ads, Google Play Games Services, iCloud and the stores is sent directly to the relevant provider (Google or Apple) and handled under that provider’s privacy policy.
+We entrust the operation of the servers used for purchase checks and news to Cloudflare, Inc. and the processing of play records and error reports to Google LLC. Information relating to ads, Google Play Games Services, iCloud and the stores is sent directly to the relevant provider (Google or Apple) and handled under that provider’s privacy policy.
 
 - Apple Privacy Policy: <https://www.apple.com/legal/privacy/>
 - Cloudflare Privacy Policy: <https://www.cloudflare.com/privacypolicy/>
