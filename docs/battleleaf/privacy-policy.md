@@ -19,6 +19,16 @@ iPhone、iPad では、端末の設定により、これらの記録がお客様
 - 受け取ったお知らせと、贈り物を受け取ったかどうかは、お客様の端末の中にだけ保存します。
 - お知らせの配信には、米国 Cloudflare, Inc. のサービスを使います。
 
+### お知らせの通知
+
+お客様がアプリの中で「受け取る」を選び、端末の通知を許可した場合に限り、新しいお知らせや贈り物が届いたことを端末の通知でお知らせします。
+
+- 通知を届けるために、Google の Firebase Cloud Messaging を使います。
+- 通知を受け取っている間、次の情報が Google に送られます。通知の宛先になる番号（アプリのインストールごとに作られる番号。iPhone と iPad では Apple が発行する通知用の番号も含みます）、端末の種類、OS の版、言語、タイムゾーン、アプリの版。
+- 当社のサーバーは、これらの情報を受け取らず、保存しません。通知は全ての方に同じ内容を送り、お客様ごとの内容は含めません。
+- 通知は、アプリの「設定」の「お知らせを通知で受け取る」、または端末の設定でいつでも止められます。止めると、宛先の登録を解除します。
+- 通知が届いたことや、通知を開いたことは、利用状況の記録に含めません。
+
 ## 2. 購入の情報
 
 有料コンテンツの決済は App Store または Google Play が行います。当社は、クレジットカード番号などの支払い情報を受け取りません。
@@ -87,6 +97,7 @@ iPhone、iPad では、端末の設定により、これらの記録がお客様
 | --- | --- | --- | --- |
 | Google LLC | Google AdMob、User Messaging Platform | 動画広告の配信と同意の管理 | [Google プライバシーポリシー](https://policies.google.com/privacy)、[Google によるデータの利用](https://policies.google.com/technologies/partner-sites) |
 | Google LLC | Google Analytics for Firebase、Firebase Crashlytics | 利用状況の分析、不具合の調査 | [Firebase のプライバシーとセキュリティ](https://firebase.google.com/support/privacy) |
+| Google LLC | Firebase Cloud Messaging | お知らせの通知の配信 | [Firebase のプライバシーとセキュリティ](https://firebase.google.com/support/privacy) |
 | Google LLC | Google Play | Android での決済と購入の照会 | [Google プライバシーポリシー](https://policies.google.com/privacy) |
 | Apple Inc. | App Store | iPhone、iPad での決済と購入の確認 | [Apple プライバシーポリシー](https://www.apple.com/jp/legal/privacy/) |
 | Cloudflare, Inc. | Cloudflare Workers、D1、Pages | Android の購入を確認するサーバーの運用、お知らせの配信 | [Cloudflare プライバシーポリシー](https://www.cloudflare.com/ja-jp/privacypolicy/) |
