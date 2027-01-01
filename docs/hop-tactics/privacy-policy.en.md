@@ -31,7 +31,7 @@ You can change your ad consent at any time from “Ad privacy settings” (広�
 
 This section applies only to versions of the App that have this setting under “Settings” (設定).
 
-The App sends each of the two kinds of information below to Google’s Firebase only while you have turned it on, either under “Settings” (設定) in the App or in a prompt shown once after you clear an island. Both settings are off at first. You can turn them off at any time.
+The App sends the information below to Google’s Firebase. It tells you in the App first, and starts sending only after you have confirmed. Where the law requires consent, it sends only after you give your consent. You can turn each item off at any time from “Data and privacy” (データとプライバシー) under “Settings” (設定) in the App. Turning them off does not change any feature of the game.
 
 | Item | Information sent | Purpose |
 | --- | --- | --- |
